@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jewelry - Source With Kiyani</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Source With Kiyani</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About & Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a> / <a href="products.html">Products</a> / <span>Jewelry</span>
+        </div>
+    </div>
+
+    <!-- PAGE HEADER -->
+    <section class="category-page-header">
+        <h1>💍 Jewelry & Accessories</h1>
+        <p>Wholesale jewelry from China - Men's & Women's Jewelry</p>
+    </section>
+
+    <!-- FILTER BUTTONS -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterProducts('all')">All Products</button>
+                <button class="filter-btn" onclick="filterProducts('men')">👨 Men's</button>
+                <button class="filter-btn" onclick="filterProducts('women')">👩 Women's</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid" id="productsGrid">
+                
+                <!-- MEN'S JEWELRY 1 -->
+                <div class="product-card" data-category="men">
+                    <div class="product-badge men">Men's</div>
+                    <div class="product-img">📿</div>
+                    <h3>Men's Bracelets</h3>
+                    <p>Leather bracelets, steel bracelets, beaded bracelets. Various styles.</p>
+                    <div class="product-info">
+                        <span class="moq">MOQ: 500 pcs</span>
+                        <span class="price">$1 - $5</span>
+                    </div>
+                    <a href="about.html#contact" class="btn-product">Get Quote</a>
+                </div>
+
+                <!-- MEN'S JEWELRY 2 -->
+                <div class="product-card" data-category="men">
+                    <div class="product-badge men">Men's</div>
+                    <div class="product-img">📿</div>
+                    <h3>Men's Necklaces</h3>
+                    <p>Chain necklaces, pendant necklaces, stainless steel. Modern designs.</p>
+                    <div class="product-info">
+                        <span class="moq">MOQ: 500 pcs</span>
+                        <span class="price">$2 - $8</span>
+                    </div>
+                    <a href="about.html#contact" class="btn-product">Get Quote</a>
+                </div>
+
+                <!-- MEN'S JEWELRY 3 -->
+                <div class="product-card" data-category="men">
+                    <div class="product-badge men">Men's</div>
+                    <div class="product-img">💍</div>
+                    <h3>Men's Rings</h3>
+                    <p>Stainless steel rings, titanium rings, fashion rings. Various sizes.</p>
+                    <div class="product-info">
+                        <span class="moq">MOQ: 500 pcs</span>
+                        <span class="price">$1 - $6</span>
+                    </div>
+                    <a href="about.html#contact" class="btn-product">Get Quote</a>
+                </div>
+
+                <!-- MEN'S JEWELRY 4 -->
+                <div class="product-card" data-category="men">
+                    <div class="product-badge men">Men's</div>
+                    <div class="product-img">👔</div>
+                    <h3>Men's Cufflinks & Tie Clips</h3>
+                    <p>Business accessories, elegant designs, quality materials.</p>
+                    <div class="product-info">
+                        <span class="moq">MOQ: 500 pcs</span>
+                        <span class="price">$2 - $10</span>
+                    </div>
+                    <a href="about.html#contact" class="btn-product">Get Quote</a>
+                </div>
+
+                <!-- WOMEN'S JEWELRY 1 -->
+                <div class="product-card" data-category="women">
+                    <div class="product-badge women">Women's</div>
+                    <div class="product-img">📿</div>
+                    <h3>Women's Necklaces</h3>
+                    <p>Fashion necklaces, pendant necklaces, chain necklaces. Various designs.</p>
+                    <div class="product-info">
+                        <span class="moq">MOQ: 500 pcs</span>
+                        <span class="price">$2 - $12</span>
+                    </div>
+                    <a href="about.html#contact" class="btn-product">Get Quote</a>
+                </div>
+
+                <!-- WOMEN'S JEWELRY 2 -->
+                <div class="product-card" data-category="women">
+                    <div class="product-badge women">Women's</div>
+                    <div class="product-img">💍</div>
+                    <h3>Women's Rings</h3>
+                    <p>Fashion rings, engagement style, cubic zirconia, adjustable sizes.</p>
+                    <div class="product-info">
+                        <span class="moq">MOQ: 500 pcs</span>
+                        <span class="price">$1 - $8</span>
+                    </div>
+                    <a href="about.html#contact" class="btn-product">Get Quote</a>
+                </div>
+
+                <!-- WOMEN'S JEWELRY 3 -->
+                <div class="product-card" data-category="women">
+                    <div class="product-badge women">Women's</div>
+                    <div class="product-img">👂</div>
+                    <h3>Women's Earrings</h3>
+                    <p>Stud earrings, drop earrings, hoop earrings. Elegant and fashionable.</p>
+                    <div class="product-info">
+                        <span class="moq">MOQ: 500 pairs</span>
+                        <span class="price">$1 - $6</span>
+                    </div>
+                    <a href="about.html#contact" class="btn-product">Get Quote</a>
+                </div>
+
+                <!-- WOMEN'S JEWELRY 4 -->
+                <div class="product-card" data-category="women">
+                    <div class="product-badge women">Women's</div>
+                    <div class="product-img">💎</div>
+                    <h3>Women's Bracelets</h3>
+                    <p>Charm bracelets, bangle bracelets, chain bracelets. Various materials.</p>
+                    <div class="product-info">
+                        <span class="moq">MOQ: 500 pcs</span>
+                        <span class="price">$2 - $10</span>
+                    </div>
+                    <a href="about.html#contact" class="btn-product">Get Quote</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BACK BUTTON -->
+    <section class="back-section">
+        <div class="container">
+            <a href="products.html" class="btn-back">← Back to Categories</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Source With Kiyani</h3>
+                    <p>B2B Sourcing Agent</p>
+                    <p>📍 Guangzhou, China</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Products</h3>
+                    <p><a href="clothes.html">Clothes</a></p>
+                    <p><a href="shoes.html">Shoes</a></p>
+                    <p><a href="bags.html">Bags</a></p>
+                    <p><a href="jewelry.html">Jewelry</a></p>
+                    <p><a href="watches.html">Watches</a></p>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <p>📧 sourcewithkiyani@gmail.com</p>
+                    <p>📱 +971 52 890 8747</p>
+                    <p>💬 WeChat: raja.kiyani</p>
+                </div>
+            </div>
+            <p class="copyright">© 2024 Source With Kiyani. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- FILTER SCRIPT -->
+    <script>
+        function filterProducts(category) {
+            const products = document.querySelectorAll('.product-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+            
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            products.forEach(product => {
+                if (category === 'all') {
+                    product.style.display = 'block';
+                } else {
+                    if (product.getAttribute('data-category') === category) {
+                        product.style.display = 'block';
+                    } else {
+                        product.style.display = 'none';
+                    }
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>

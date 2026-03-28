@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bags & Luggage - Source With Kiyani</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Source With Kiyani</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About & Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a> / <a href="products.html">Products</a> / <span>Bags</span>
+        </div>
+    </div>
+
+    <!-- PAGE HEADER -->
+    <section class="category-page-header">
+        <h1>👜 Bags & Luggage</h1>
+        <p>Wholesale bags from China - Men's & Women's Bags</p>
+    </section>
+
+    <!-- FILTER BUTTONS -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterProducts('all')">All Products</button>
+                <button class="filter-btn" onclick="filterProducts('men')">👨 Men's</button>
+                <button class="filter-btn" onclick="filterProducts('women')">👩 Women's</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid" id="productsGrid">
+                
+                <!-- MEN'S BAGS 1 -->
+                <div class="product-card" data-category="men">
+                    <div class="product-badge men">Men's</div>
+                    <div class="product-img">🎒</div>
+                    <h3>Men's Backpacks</h3>
+                    <p>Business backpacks, school bags, laptop compartment. Durable materials.</p>
+                    <div class="product-info">
+                        <span class="moq">MOQ: 500 pcs</span>
+                        <span class="price">$8 - $18</span>
+                    </div>
+                    <a href="about.html#contact" class="btn-product">Get Quote</a>
+                </div>
+
+                <!-- MEN'S BAGS 2 -->
+                <div class="product-card" data-category="men">
+                    <div class="product-badge men">Men's</div>
+                    <div class="product-img">💼</div>
+                    <h3>Men's Briefcases</h3>
+                    <p>Professional business bags, leather/PU material. Multiple compartments.</p>
+                    <div class="product-info">
+                        <span class="moq">MOQ: 300 pcs</span>
+                        <span class="price">$12 - $25</span>
+                    </div>
+                    <a href="about.html#contact" class="btn-product">Get Quote</a>
+                </div>
+
+                <!-- MEN'S BAGS 3 -->
+                <div class="product-card" data-category="men">
+                    <div class="product-badge men">Men's</div>
+                    <div class="product-img">🎒</div>
+                    <h3>Men's Travel Bags</h3>
+                    <p>Duffel bags, gym bags, weekend bags. Large capacity and durable.</p>
+                    <div class="product-info">
+                        <span class="moq">MOQ: 500 pcs</span>
+                        <span class="price">$10 - $22</span>
+                    </div>
+                    <a href="about.html#contact" class="btn-product">Get Quote</a>
+                </div>
+
+                <!-- MEN'S BAGS 4 -->
+                <div class="product-card" data-category="men">
+                    <div class="product-badge men">Men's</div>
+                    <div class="product-img">👝</div>
+                    <h3>Men's Messenger Bags</h3>
+                    <p>Crossbody bags, shoulder bags, casual style. Canvas and leather options.</p>
+                    <div class="product-info">
+                        <span class="moq">MOQ: 500 pcs</span>
+                        <span class="price">$7 - $16</span>
+                    </div>
+                    <a href="about.html#contact" class="btn-product">Get Quote</a>
+                </div>
+
+                <!-- WOMEN'S BAGS 1 -->
+                <div class="product-card" data-category="women">
+                    <div class="product-badge women">Women's</div>
+                    <div class="product-img">👜</div>
+                    <h3>Women's Handbags</h3>
+                    <p>Fashion handbags, tote bags, shoulder bags. Various colors and designs.</p>
+                    <div class="product-info">
+                        <span class="moq">MOQ: 300 pcs</span>
+                        <span class="price">$8 - $20</span>
+                    </div>
+                    <a href="about.html#contact" class="btn-product">Get Quote</a>
+                </div>
+
+                <!-- WOMEN'S BAGS 2 -->
+                <div class="product-card" data-category="women">
+                    <div class="product-badge women">Women's</div>
+                    <div class="product-img">👛</div>
+                    <h3>Women's Crossbody Bags</h3>
+                    <p>Small crossbody bags, sling bags, evening bags. Elegant designs.</p>
+                    <div class="product-info">
+                        <span class="moq">MOQ: 500 pcs</span>
+                        <span class="price">$5 - $15</span>
+                    </div>
+                    <a href="about.html#contact" class="btn-product">Get Quote</a>
+                </div>
+
+                <!-- WOMEN'S BAGS 3 -->
+                <div class="product-card" data-category="women">
+                    <div class="product-badge women">Women's</div>
+                    <div class="product-img">🎒</div>
+                    <h3>Women's Backpacks</h3>
+                    <p>Fashion backpacks, school bags, travel backpacks. Stylish and practical.</p>
+                    <div class="product-info">
+                        <span class="moq">MOQ: 500 pcs</span>
+                        <span class="price">$7 - $18</span>
+                    </div>
+                    <a href="about.html#contact" class="btn-product">Get Quote</a>
+                </div>
+
+                <!-- WOMEN'S BAGS 4 -->
+                <div class="product-card" data-category="women">
+                    <div class="product-badge women">Women's</div>
+                    <div class="product-img">👜</div>
+                    <h3>Women's Clutch & Evening Bags</h3>
+                    <p>Party bags, clutches, elegant evening bags. Perfect for special occasions.</p>
+                    <div class="product-info">
+                        <span class="moq">MOQ: 300 pcs</span>
+                        <span class="price">$6 - $14</span>
+                    </div>
+                    <a href="about.html#contact" class="btn-product">Get Quote</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BACK BUTTON -->
+    <section class="back-section">
+        <div class="container">
+            <a href="products.html" class="btn-back">← Back to Categories</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Source With Kiyani</h3>
+                    <p>B2B Sourcing Agent</p>
+                    <p>📍 Guangzhou, China</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Products</h3>
+                    <p><a href="clothes.html">Clothes</a></p>
+                    <p><a href="shoes.html">Shoes</a></p>
+                    <p><a href="bags.html">Bags</a></p>
+                    <p><a href="jewelry.html">Jewelry</a></p>
+                    <p><a href="watches.html">Watches</a></p>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <p>📧 sourcewithkiyani@gmail.com</p>
+                    <p>📱 +971 52 890 8747</p>
+                    <p>💬 WeChat: raja.kiyani</p>
+                </div>
+            </div>
+            <p class="copyright">© 2024 Source With Kiyani. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- FILTER SCRIPT -->
+    <script>
+        function filterProducts(category) {
+            const products = document.querySelectorAll('.product-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+            
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            products.forEach(product => {
+                if (category === 'all') {
+                    product.style.display = 'block';
+                } else {
+                    if (product.getAttribute('data-category') === category) {
+                        product.style.display = 'block';
+                    } else {
+                        product.style.display = 'none';
+                    }
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>
